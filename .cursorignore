@@ -1,0 +1,13 @@
+# Add directories or file patterns to ignore during indexing (e.g. foo/ or *.csv)
+*node_modules
+/node_modules
+/backend/node_modules
+/frontend/node_modules
+/backend/dist
+/frontend/dist
+/backend/.next
+/frontend/.next
+/backend/out
+/frontend/out
+/backend/build
+/frontend/build
